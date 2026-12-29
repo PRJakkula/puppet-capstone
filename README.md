@@ -10,8 +10,8 @@ mkdir -p ~/puppet-capstone/control-repo
 cd ~/puppet-capstone/control-repo
 pwd
 git init
-git config --global user.name Rameshpvl
-git config --global user.email ramesh.pvl@gmail.com
+git config --global user.name PRJakkula
+git config --global user.email jakkulapavanraj@gmail.com
 mkdir -p data/{environments,os,nodes}
 mkdir -p manifests
 mkdir -p site/profile/manifests/webserver
